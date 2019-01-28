@@ -20,7 +20,8 @@ ___
 
 ## Getting Started
 
- - [Deploy](deploy-container-storage): your own Container Storage.
+ - [Deploy Your Own](deploy-container-storage): your own Container Storage.
+ - [Example API Interaction](Example-API-Interaction) to show how the static content renders into the RESTful endpoints.
  - [Technical Specification](Technical-Specification): and details for how the repository is structured, including proof of concept notes and examples.
 
 
