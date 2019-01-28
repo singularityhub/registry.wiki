@@ -1,19 +1,6 @@
 Welcome to the container-storage wiki!
 
-# Why do we need a static registry?
-
-It's not always affordable to host an entire registry server, meaning somewhere
-to run a Docker Registry that hosts an API plus blobs. It's much more realistic
-today (or desired) to want to have some API to serve metadata (and there is no reason
-this couldn't be statically hosted) and then a storage of choice such as S3, 
-Google Storage, etc. This would make all kinds of build and deploy pipelines possible,
-sort of like a "Choose your own adventure" for registries. For example:
-
- 1. Maintain registry API statically on Github pages
- 2. Build, check, update containers with Github Actions, TravisCI, CircleCI, or other continuous integration service
- 3. On successful CI (tests pass hooray!) update record in registry (static content) and push to storage.
-
-Thus, container-storage is a static registry for serving scientific [linux containers](https://opensource.com/resources/what-are-linux-containers) like Singularity. The registry here is a central hub for:
+container-storage is a static registry for serving scientific [linux containers](https://opensource.com/resources/what-are-linux-containers) like Singularity. The registry here is a central hub for:
 
  - describing containers in object storage
  - providing a web interface to explore, along with a programmatic API
