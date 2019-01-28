@@ -1,7 +1,7 @@
 The web interface, akin to the API, is rendered on GitGub pages according to
 the organization of the files. Let's look at the structure of the repository and review what everything is:
 
-# How does it work?
+## How does it work?
 The site is rendered via [jekyll](https://jekyllrb.com), which magically can render our markdown files into json, html, and whatever else we can dream up. 
 
 # Things you care about
