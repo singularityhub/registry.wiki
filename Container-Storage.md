@@ -1,6 +1,6 @@
 Welcome to the container-storage wiki!
 
-container-storage is a static registry for serving scientific [linux containers](https://opensource.com/resources/what-are-linux-containers) like Singularity. The registry here is a central hub for:
+container-storage is a *static* registry for serving scientific [linux containers](https://opensource.com/resources/what-are-linux-containers) like Singularity. The registry here is a central hub for:
 
  - describing containers in object storage
  - providing a web interface to explore, along with a programmatic API
