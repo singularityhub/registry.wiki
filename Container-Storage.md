@@ -21,6 +21,10 @@ ___
  - [Web Interface](Web-Interface): a quick explanation of how the GitHub repository renders into the web interface.
  - [Technical Specification](Technical-Specification): and details for how the repository is structured, including proof of concept notes and examples.
 
+## Next Steps
+
+ 1. I will create GitHub Actions to interact with storage, and build.
+ 2. I'll connect the two so that there is a workflow to update the GitHub repository, and it will build and deploy a new container to storage and the API.
 
 ## Resources
 - [singularity software](https://sylabs.io/guides/3.0/user-guide/) to learn about Singularity (the first container tested with the static registry).
