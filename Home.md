@@ -21,7 +21,7 @@ ___
 ## Getting Started
 
  - [Deploy](deploy-container-storage): your own Container Storage.
- - [Technical Specification](Technical Specification): and details for how the repository is structured, including proof of concept notes and examples.
+ - [Technical Specification](Technical-Specification): and details for how the repository is structured, including proof of concept notes and examples.
 
 
 ## Resources
