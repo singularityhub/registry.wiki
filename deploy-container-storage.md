@@ -1,4 +1,4 @@
-# Background
+# The Registry Responsibilities
 
 Before you deploy your own static registry, you should have a strong understanding of how it works, and what the static registry is responsible for.
 
@@ -9,11 +9,19 @@ The static registry must:
  - upon submission, test the validity of an entry
  - accept containers built from any other repository or strategy, so long as the contribution opens up a pull request with a metadata file to be tested, and that will be used to generate manifests. 
 
-## Non-Responsibilities
+The registry is *not* responsible for building containers. In fact, the registry is agnostic to how the user does this! All the registry cares about is that a pull request is made to add a new metadata file (with some folder organization) with a record of a container that has been built.
 
-The registry is *not* responsible for:
+**under development**
 
- - building containers
+# A Registry Builder
+
+A registry builder should be another GitHub repository that has some continuous integration setup to build (test if you can) and deploy a container to some static storage. Importantly, the GitHub repository should have a GitHub action that will be triggered on deployments to then retrieve deployment metadata and update the record.
+
+We will have example templates for different builders. Each builder is a modular repository (with one or more container recipes) that will also have a continuous integration configuration file, and a `.github/main.workflow` file.
+
+**under development**
+
+# Dinosaur Thinking Space
 
 ## External Helpers
 
