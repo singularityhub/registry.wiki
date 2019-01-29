@@ -32,3 +32,11 @@ This means that the follow workflows are supported:
  2. The registry assumes that management of its entries are done via pull requests, or otherwise in an open source model where bugs are reported and fixed in this manner. 
 
 Still thinking about the above - I don't like the possibility of a decoupling between storage and the registry (this is not reliable).
+
+## Test 1.
+
+This first test is based on the idea that a registry is the namespace under an entire GitHub organization. We do this so that it's possible to easily submit pull requests (programatically) from a GitHub repository owned by the organization to the base of the registry. For example, let's start with the GitHub organization [singularityhub](https://www.github.com/singularityhub).
+
+ - It must be possible to have other repositories here that aren't intended to build
+ - Each build repository should be able to have its own strategy to build, as long as the pull request to update the registry is done via GitHub Actions (or however the agent chooses).
+ - The registry repository must not have the requirement of being hosted at the organization (main) GitHub pages. For example, [https://singularityhub.github.io/](https://singularityhub.github.io/) is a central site and the registry is at [https://singularityhub.github.io/container-storage/](https://singularityhub.github.io/). I might rename this to something else, because it isn't actually a container-storage persay.
