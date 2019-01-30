@@ -1,6 +1,13 @@
-# The Registry Responsibilities
+Before you deploy your own static registry, you should have a strong understanding of how the different kinds work, and what a static registry is responsible for. 
 
-Before you deploy your own static registry, you should have a strong understanding of how it works, and what the static registry is responsible for.
+## Static Registry Examples
+
+There are several example static registries, depending on your use case:
+
+### Basic
+The [basic registry](https://www.github.com/singularityhub/registry) is the registry deployed at the repository [singularityhub/registry](https://www.github.com/singularityhub/registry) that makes the assumption that you want to store all of your build recipes within one repository, use CircleCI to build and deploy (saving images as artifacts).
+
+## Registry Responsibilities
 
 ## Responsibilities
 The static registry must:
