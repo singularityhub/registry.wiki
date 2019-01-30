@@ -19,6 +19,7 @@ ___
  - [Example API Interaction](Example-API-Interaction) to show how the static content renders into the RESTful endpoints.
  - [Web Interface](Web-Interface): a quick explanation of how the GitHub repository renders into the web interface.
  - [Technical Specification](Technical-Specification): and details for how the repository is structured, including proof of concept notes and examples.
+ - [Registry Responsibilities](Registry-Responsibilities): to explain what a static registry can and cannot do.
 
 ## Next Steps
 
