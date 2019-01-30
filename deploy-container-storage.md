@@ -5,7 +5,43 @@ Before you deploy your own static registry, you should have a strong understandi
 There are several example static registries, depending on your use case:
 
 ### Basic
-The [basic registry](https://www.github.com/singularityhub/registry) is the registry deployed at the repository [singularityhub/registry](https://www.github.com/singularityhub/registry) that makes the assumption that you want to store all of your build recipes within one repository, use CircleCI to build and deploy (saving images as artifacts).
+
+The [basic registry](https://www.github.com/singularityhub/registry) is the registry deployed at the repository [singularityhub/registry](https://www.github.com/singularityhub/registry) that makes the assumption that you want to store all of your build recipes within one repository, use CircleCI to build and deploy (saving images as artifacts). 
+
+#### Setup
+To deploy this registry you can:
+
+ - Fork or download [singularityhub/registry](https://www.github.com/singularityhub/registry) to your own GitHub account. The name that you choose will be the deployment URL for your registry (e.g., https://<org>.github.io/<repo> 
+ - Customize metadata such as the registry name and maintainer in the _config.yml
+ - [Connect your repository](https://circleci.com/docs/2.0/getting-started/#setting-up-your-build-on-circleci) to CircleCI
+
+#### Add a New Container
+
+How does building work? Each folder represents a namespace. For example, the folder `vanessa/greeting` maps to a container collection that will be served at `https://singularityhub.github.io/vanessa/greeting`, with manifests for tags under `https://singularityhub.github.io/vanessa/greeting/manifests/<tag>`. This means that to add a new container collection namespace, just create a folder for it. Since we will store recipes organized by manifest, just make that folder path:
+
+```bash
+          # <container>/manifests/<tag>
+$ mkdir -p vanessa/salad/manifests/latest
+```
+
+And since we store the recipe for each tag in the manifests folder, you can add the Singularity file there:
+
+```bash
+$ touch vanessa/salad/manifests/latest/Singularity
+```
+
+That's it! Write your recipe there, and then open a pull request to build the container. Once the container is built, you need to approve the Hold in the continuous integration, and then the rest of the container's metadata files will be generated and pushed back to the master branch.
+
+#### Update a Container
+I found it unreliable to rely on changes to Singularity files based on commits, so instead we take a simple approach. After you deploy a container, the continuous integration generates a README.md in the container's manifest tag folder. For example:
+
+```bash
+$ ls vanessa/salad/manifests/latest
+   Singularity     # we generated this one
+   README.md       # this was generated for us
+```
+
+To rebuild the container, simply delete the README.md in a pull request. It will be built and generated again to update the container.
 
 ## Registry Responsibilities
 
