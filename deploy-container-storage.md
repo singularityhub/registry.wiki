@@ -1,8 +1,4 @@
-Before you deploy your own static registry, you should have a strong understanding of how the different kinds work, and what a static registry is responsible for. 
-
-## Static Registry Examples
-
-There are several example static registries, depending on your use case:
+This guide will review how to deploy different kinds of static registries. We currently just have a basic example, and soon will have a Google Cloud builder example.
 
 ### Basic
 
@@ -59,3 +55,21 @@ $ ls vanessa/salad/manifests/latest
 ```
 
 To rebuild the container, simply delete the README.md in a pull request. It will be built and generated again to update the container.
+
+#### Get a Container
+
+It's not clear to me yet how this will (or could) be integrated with a tool like Singularity or Docker, but you can easily get the url for the container (to wget) via a curl:
+
+```bash
+$ curl https://singularityhub.github.io/registry/vanessa/greeting/manifests/latest/ | jq --raw-output '.layers [] .urls [0]'
+```
+```
+https://storage.googleapis.com/singularityhub/singularityhub/github.com/vsoch/singularity-images/130504089d5b2b44e2788992d0de75b625da6796/a1025471b564766d08bdf2cb062c795c/a1025471b564766d08bdf2cb062c795c.simg
+```
+And here is a different tag:
+
+```bash
+$ curl https://singularityhub.github.io/registry/vanessa/greeting/manifests/asciiart/ | jq --raw-output '.layers [] .urls [0]'
+https://45-167740989-gh.circle-artifacts.com/0/singularity-containers/vanessa/greeting/asciiart/c64213394d9a8cd90cea402d8bf6bc9fdd98a2a435b6c3796f6f63cceda9b9c3.sif
+```
+If you are astute, you'll notice that the storage locations are different! This will be the next addition / example to add, how to specify different kinds of builders.
