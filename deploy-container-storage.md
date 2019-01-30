@@ -62,8 +62,6 @@ It's not clear to me yet how this will (or could) be integrated with a tool like
 
 ```bash
 $ curl https://singularityhub.github.io/registry/vanessa/greeting/manifests/latest/ | jq --raw-output '.layers [] .urls [0]'
-```
-```
 https://storage.googleapis.com/singularityhub/singularityhub/github.com/vsoch/singularity-images/130504089d5b2b44e2788992d0de75b625da6796/a1025471b564766d08bdf2cb062c795c/a1025471b564766d08bdf2cb062c795c.simg
 ```
 And here is a different tag:
