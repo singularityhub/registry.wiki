@@ -6,6 +6,8 @@ This guide will review how to deploy different kinds of static registries. We cu
 
 The current examples all use CircleCI artifact storage for (non production) storage, and we will soon have examples that use Google Cloud Storage.
 
+-------------------------------------------------
+
 ### Basic
 
 The [basic registry](https://www.github.com/singularityhub/registry) is the registry deployed at the repository [singularityhub/registry](https://www.github.com/singularityhub/registry) that makes the assumption that you want to store all of your build recipes within one repository, use CircleCI to build and deploy (saving images as artifacts). 
@@ -77,7 +79,7 @@ I've tested creating repositories within the same GitHub organization, but logic
 
 Unlike the basic registry, the organizational registry has a namespace based on the GitHub repositories that submit containers to it! So if you are submitting a container from `singularityhub/ubuntu`, the container will be served from `https://singularityhub.github.io/singularityhub/ubuntu`, with manifests and tags under `https://singularityhub.github.io/singularityhub/ubuntu/manifests/<tag>`. 
 
-> How do I create a tag for a container collection?
+##### How do I create a tag for a container collection?
 
 Unlike the basic registry, the tags for your containers follow the Singularity Hub standard. The extension of the Singularity file maps to a tag. For example, `Singularity` will build the tag "latest" and `Singularity.pancakes` will build the tag `pancakes`.
 
