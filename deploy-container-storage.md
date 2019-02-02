@@ -1,7 +1,7 @@
 This guide will review how to deploy different kinds of static registries. We currently have two kinds: 
 
- - [Basic Registry](#basic) the first is a basic example that builds and hosts the registry under one repository. 
- - [Org Registry](#organizational) The second is an organizational registry that has a central repository for manifests that is updated via container builds from other repositories.
+ - [Basic Registry](#basic) the first is a basic example that builds and hosts the registry under one repository.  [demo](https://singularityhub.github.io/registry/)
+ - [Org Registry](#organizational) The second is an organizational registry that has a central repository for manifests that is updated via container builds from other repositories. [demo](https://singularityhub.github.io/registry-org/)
  - [Interaction](#interaction) how to interact with your registry manifest and tags endpoints.
 
 The current examples all use CircleCI artifact storage for (non production) storage, and we will soon have examples that use Google Cloud Storage.
