@@ -8,8 +8,8 @@ These examples are being put together.
 
 | registry | repository |  storage | continuous integration | builder |
 |----------|-------------|----------|------------------------|---------|
-| GitHub Pages | [centos](https://www.github.com/singularityhub/centos) |  CircleCI artifacts | CircleCI | CircleCI |
-| GitHub Pages | busybox |  Google Storage | CircleCI | CircleCI |
-| GitHub Pages | nginx | Google Storage | CircleCI | Google Cloud Build |
-| GitHub Pages | | Google Storage | Github Actions | Google Cloud Build |
+| GitHub | [centos](https://www.github.com/singularityhub/centos) |  CircleCI artifacts | CircleCI | CircleCI |
+| GitHub | busybox |  Google Storage | CircleCI | CircleCI |
+| GitHubs | nginx | Google Storage | CircleCI | Google Cloud Build |
+| GitHub | | Google Storage | Github Actions | Google Cloud Build |
 | Google Source Repositories | | Google Storage | | Google Cloud Build |
