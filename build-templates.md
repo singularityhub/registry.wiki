@@ -12,8 +12,8 @@ In the table below, the link to the first repository is the build template, and 
 |----------|-------------|----|------|------------------------|---------|
 | [GitHub](https://pages.github.com/) | [centos](https://www.github.com/singularityhub/centos)| [PR](https://github.com/singularityhub/registry-org/pull/3) |  CircleCI artifacts | CircleCI | CircleCI |
 | [GitHub](https://pages.github.com/) | [busybox](https://www.github.com/singularityhub/busybox) |  [PR](https://github.com/singularityhub/registry-org/pull/5) |  Google Storage | CircleCI | CircleCI |
-| [GitHub](https://pages.github.com/) | nginx || Google Storage | CircleCI | Google Cloud Build |
-| [GitHub](https://pages.github.com/) | | Google Storage | Github | Google Cloud Build |
+| [GitHub](https://pages.github.com/) | nginx | | Google Storage | CircleCI | Google Cloud Build |
+| [GitHub](https://pages.github.com/) | | | Google Storage | Github | Google Cloud Build |
 | [GitHub](https://pages.github.com/) | | |  TravisCI artifacts | TravisCI | TravisCI |
 | [GitHub](https://pages.github.com/) | | |  Google Storage | TravisCI | TravisCI |
 | [GitHub](https://pages.github.com/) | | | Google Storage | TravisCI | Google Cloud Build |
