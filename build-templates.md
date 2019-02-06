@@ -8,5 +8,7 @@ These examples are being put together.
 
 | repository |  storage | continuous integration | builder |
 -------------|----------|------------------------|---------|
-| [centos](https://www.github.com/singularityhub/centos) and [ubuntu](https://www.github.com/singularityhub/ubuntu) |  CircleCI artifacts | CircleCI | CircleCI |
-| [busybox](https://www.github.com/singularityhub/busybox) |  Google Storage | CircleCI | CircleCI |
+| [centos](https://www.github.com/singularityhub/centos) |  CircleCI artifacts | CircleCI | CircleCI |
+| busybox |  Google Storage | CircleCI | CircleCI |
+| nginx | Google Storage | CircleCI | Google Cloud Build |
+|    | Google Storage | Github Actions | Google Cloud Build |
