@@ -6,5 +6,7 @@ These examples are being put together.
 
 ## Static Organizational Registry
 
- - [centos](https://www.github.com/singularityhub/centos) and [ubuntu](https://www.github.com/singularityhub/ubuntu) are examples to use *CircleCI* to both build and deploy to CircleCI artifacts.
- - [busybox](https://www.github.com/singularityhub/busybox) also uses *CircleCI* to build, but pushes to Google Storage.
+| repository |  storage | continuous integration | builder |
+-------------|----------|------------------------|---------|
+| [centos](https://www.github.com/singularityhub/centos) and [ubuntu](https://www.github.com/singularityhub/ubuntu) |  CircleCI artifacts | CircleCI | CircleCI |
+| [busybox](https://www.github.com/singularityhub/busybox) |  Google Storage | CircleCI | CircleCI |
