@@ -6,10 +6,12 @@ These examples are being put together.
 
 ## Static Organizational Registry
 
-| registry | repository |  storage | continuous integration | builder |
+| registry | repository |  storage | CI | builder |
 |----------|-------------|----------|------------------------|---------|
 | GitHub | [centos](https://www.github.com/singularityhub/centos) |  CircleCI artifacts | CircleCI | CircleCI |
 | GitHub | busybox |  Google Storage | CircleCI | CircleCI |
 | GitHubs | nginx | Google Storage | CircleCI | Google Cloud Build |
 | GitHub | | Google Storage | Github Actions | Google Cloud Build |
 | Google Source Repositories | | Google Storage | | Google Cloud Build |
+
+*CI: continuous integration
