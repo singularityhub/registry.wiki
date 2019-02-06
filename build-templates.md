@@ -12,6 +12,10 @@ These examples are being put together.
 | [GitHub](https://pages.github.com/) | busybox |  Google Storage | CircleCI | CircleCI |
 | [GitHub](https://pages.github.com/) | nginx | Google Storage | CircleCI | Google Cloud Build |
 | [GitHub](https://pages.github.com/) | | Google Storage | Github Actions | Google Cloud Build |
+| [GitHub](https://pages.github.com/) |  |  TravisCI artifacts | TravisCI | TravisCI |
+| [GitHub](https://pages.github.com/) |  |  Google Storage | TravisCI | TravisCI |
+| [GitHub](https://pages.github.com/) |  | Google Storage | TravisCI | Google Cloud Build |
+| [GitHub](https://pages.github.com/) | | Google Storage | Github Actions | Google Cloud Build |
 | [Google](https://cloud.google.com/source-repositories/) | | Google Storage | | Google Cloud Build |
 
 *CI: continuous integration
