@@ -6,10 +6,12 @@ These examples are being put together.
 
 ## Static Organizational Registry
 
+In the table below, the link to the first repository is the build template, and the provided PR link is to show the automated pull request created from it.
+
 | registry | repository |  storage | CI | builder |
 |----------|-------------|----------|------------------------|---------|
 | [GitHub](https://pages.github.com/) | [centos](https://www.github.com/singularityhub/centos) |  CircleCI artifacts | CircleCI | CircleCI |
-| [GitHub](https://pages.github.com/) | busybox |  Google Storage | CircleCI | CircleCI |
+| [GitHub](https://pages.github.com/) | [busybox](https://www.github.com/singularityhub/busybox) [PR](https://github.com/singularityhub/registry-org/pull/5) |  Google Storage | CircleCI | CircleCI |
 | [GitHub](https://pages.github.com/) | nginx | Google Storage | CircleCI | Google Cloud Build |
 | [GitHub](https://pages.github.com/) | | Google Storage | Github Actions | Google Cloud Build |
 | [GitHub](https://pages.github.com/) |  |  TravisCI artifacts | TravisCI | TravisCI |
